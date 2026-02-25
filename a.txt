@@ -1,0 +1,21 @@
+﻿# 1) プロジェクトへ移動
+cd <project>\child_gaze
+
+# 2) 仮想環境を作成
+python -m venv .venv
+
+# 3) このPowerShellセッションだけ実行許可して有効化
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+.venv\Scripts\Activate.ps1
+
+# 4) pip更新
+python -m pip install --upgrade pip
+
+# 5) GPU版PyTorchをインストール（CUDA 12.6）
+python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+
+# 6) 依存を一括インストール
+python -m pip install -r requirements.txt
+
+# 7) 実行
+python demo.py --device cuda

@@ -1,0 +1,27 @@
+# Virtual environments
+.venv/
+__pycache__/
+
+# Environment variables
+.env
+
+# Output files
+output.json
+
+# Test scripts
+test_mic.py
+
+# ASR directory (large models)
+asr/
+
+# Model weights (large files)
+*.pth
+*.npz
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# IDE
+.vscode/
+*.pyc

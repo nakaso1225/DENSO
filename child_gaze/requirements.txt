@@ -1,0 +1,17 @@
+﻿opencv-python
+numpy
+Pillow
+torch
+torchvision
+matplotlib
+timm
+scikit-learn
+onnxruntime-gpu; platform_system == "Windows"
+onnxruntime; platform_system != "Windows"
+insightface
+
+SpeechRecognition
+pyaudio
+openai
+python-dotenv
+
